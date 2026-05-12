@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# Generated data can be large
+data/generated/*.h5
+data/generated/*.wav
+outputs/figures/*.png
+outputs/reports/*.csv
+outputs/reports/*.json

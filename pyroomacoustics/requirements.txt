@@ -1,0 +1,12 @@
+pyroomacoustics>=0.8.0
+numpy
+scipy
+matplotlib
+pandas
+h5py
+soundfile
+pyyaml
+tqdm
+jupyter
+ipykernel
+pytest

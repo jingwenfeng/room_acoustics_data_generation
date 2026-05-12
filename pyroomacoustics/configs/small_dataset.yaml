@@ -1,0 +1,18 @@
+# Small random dataset for play and testing
+seed: 123
+sample_rate: 16000
+num_samples: 8192
+sample_count: 30
+
+room_dim_min: [4.0, 3.0, 2.4]
+room_dim_max: [8.0, 6.0, 3.8]
+rt60_min: 0.20
+rt60_max: 0.80
+
+min_wall_distance: 0.5
+min_source_receiver_distance: 1.0
+
+use_randomized_ism: false
+max_random_displacement: 0.05
+
+output_path: data/generated/small_rir_dataset.h5
