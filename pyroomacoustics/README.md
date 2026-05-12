@@ -152,9 +152,3 @@ Notebook 03 saves:
 data/generated/dry_test_signal.wav
 data/generated/reverb_mic_signal.wav
 ```
-
-## This project is small on purpose
-
-The earlier paper project was large and strict.
-
-This project is more like a sandbox. It is for trying ideas before building a bigger dataset.
