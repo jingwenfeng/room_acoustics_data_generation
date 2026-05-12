@@ -1,4 +1,4 @@
-# Pyroomacoustics Playground
+# Pyroomacoustics
 
 This is a small project for playing with room acoustics using `pyroomacoustics`.
 
