@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# Generated datasets and external archives
+*.h5
+*.hdf5
+*.zarr/
+*.npy
+*.npz
+*.tgz
+*.tar.gz
+*.zip
+*.wav
+*.flac
+
+# Keep README placeholders
+!**/README.md
+outputs/logs/*.log
+outputs/figures/*.png
+outputs/dataset_reports/*.md
+outputs/dataset_manifests/*.json

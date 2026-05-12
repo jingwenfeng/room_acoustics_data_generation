@@ -1,0 +1,11 @@
+dataset_name: synthetic_semiblind
+description: Synthetic room-geometry data with fixed source-receiver relative relationship.
+output_subdir: data/generated/synthetic_semiblind
+generation:
+  num_samples_key: semiblind_num_samples
+semiblind:
+  enabled: true
+  relative_vector: [1.0, 0.75, 0.0]
+assumptions:
+  - The relative source-receiver vector is fixed while the absolute positions vary.
+  - If the configured vector does not fit in a sampled room after wall margins, the sampler retries.

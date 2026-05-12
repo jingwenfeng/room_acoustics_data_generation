@@ -1,0 +1,8 @@
+dataset_name: synthetic_linking
+description: Data linking sorted room geometry dimensions with opposite-wall reflection-coefficient pairs.
+output_subdir: data/generated/synthetic_linking
+generation:
+  num_samples_key: linking_num_samples
+assumptions:
+  - Wall coefficients are grouped as x, y, z opposite-wall pairs.
+  - Geometry sorting reorders the three wall-pair rows to maintain the dimension-to-pair relationship.

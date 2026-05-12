@@ -1,0 +1,12 @@
+dataset_name: synthetic_clean
+description: Clean image-source-method RIRs for baseline room geometry estimation.
+output_subdir: data/generated/synthetic_clean
+generation:
+  num_samples_key: num_samples
+  store_splits: true
+labels:
+  geometry_sorted: true
+  reflection_coefficients_sorted: true
+assumptions:
+  - Uses the custom image-source method unless backend is changed.
+  - Source and receiver are sampled uniformly inside the room subject to minimum-distance constraints.

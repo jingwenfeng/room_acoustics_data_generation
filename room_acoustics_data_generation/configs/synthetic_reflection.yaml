@@ -1,0 +1,12 @@
+dataset_name: synthetic_reflection
+description: Six-wall reflection coefficient estimation data.
+output_subdir: data/generated/synthetic_reflection
+generation:
+  num_samples_key: reflection_num_samples
+labels:
+  store_unsorted_coefficients: true
+  store_sorted_coefficients: true
+  store_geometry: true
+assumptions:
+  - Six wall coefficients are ordered as [x_min, x_max, y_min, y_max, z_min, z_max].
+  - Sorted coefficient labels are used for blind coefficient regression.

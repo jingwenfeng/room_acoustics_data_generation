@@ -1,0 +1,16 @@
+numpy
+scipy
+pandas
+matplotlib
+h5py
+zarr
+pyyaml
+tqdm
+soundfile
+librosa
+torchaudio
+jupyter
+ipykernel
+pytest
+rir-generator
+nbformat

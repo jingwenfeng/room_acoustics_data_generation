@@ -1,0 +1,23 @@
+name: room-acoustics-data-generation
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - h5py
+  - zarr
+  - pyyaml
+  - tqdm
+  - soundfile
+  - librosa
+  - jupyter
+  - ipykernel
+  - pytest
+  - nbformat
+  - pip
+  - pip:
+      - rir-generator
+      - torchaudio

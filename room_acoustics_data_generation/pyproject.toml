@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "room-acoustics-data-generation"
+version = "0.1.0"
+description = "Data-generation notebooks and modules for reproducing room acoustics DNN datasets."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Generated for paper reproduction"}]
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "h5py",
+    "zarr",
+    "pyyaml",
+    "tqdm",
+    "soundfile",
+    "librosa",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "ipykernel", "nbformat"]
+tests = ["pytest"]
+external = ["rir-generator", "torchaudio"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

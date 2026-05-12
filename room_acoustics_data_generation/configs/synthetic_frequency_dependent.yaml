@@ -1,0 +1,15 @@
+dataset_name: synthetic_frequency_dependent
+description: Full-band and sub-band RIRs for frequency-dependent reflection coefficient experiments.
+output_subdir: data/generated/synthetic_frequency_dependent
+generation:
+  num_samples_key: frequency_num_samples
+frequency_bands:
+  lowpass_0_1000: [0.0, 1000.0]
+  bandpass_1000_2000: [1000.0, 2000.0]
+  highpass_2000_4000: [2000.0, 4000.0]
+chebyshev_filter:
+  order: 10
+  ripple_db: 1.0
+assumptions:
+  - Reflection coefficients are treated as piecewise constant over the configured bands.
+  - The highpass band is represented by a highpass Chebyshev Type I filter with cutoff at 2000 Hz.

@@ -1,0 +1,18 @@
+dataset_name: synthetic_augmented_transfer
+description: Augmented synthetic transition data for transfer learning.
+output_subdir: data/generated/synthetic_augmented_transfer
+generation:
+  num_samples_key: augmented_num_samples
+augmentation:
+  gaussian_noise: true
+  random_pulses: true
+  obstacle_blocking: true
+  ard_like: true
+  snr_db_range: [30.0, 50.0]
+  pulse_window_seconds: 0.1
+  pulses_min: 10
+  pulses_max: 100
+  obstacle_attenuation: 0.1
+assumptions:
+  - ARD-like augmentation is an approximation, not an exact adaptive rectangular decomposition simulation.
+  - Obstacle blocking is a geometry-inspired pulse attenuation approximation.

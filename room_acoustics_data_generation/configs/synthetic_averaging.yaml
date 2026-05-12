@@ -1,0 +1,9 @@
+dataset_name: synthetic_averaging
+description: Averaging-method evaluation data with multiple independent RIRs per room.
+output_subdir: data/generated/synthetic_averaging
+generation:
+  num_rooms_key: num_rooms
+  rirs_per_room: 16
+assumptions:
+  - Each room has one fixed geometry and 16 independent source/receiver draws.
+  - Wall coefficients can vary per RIR, matching the prompt storage requirement.

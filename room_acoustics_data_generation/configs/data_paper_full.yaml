@@ -1,0 +1,73 @@
+run_mode: paper_full
+random_seed: 20210436
+sample_rate: 8000
+num_samples: 4096
+sound_speed: 340.0
+backend: custom
+reflection_order: 5
+use_fractional_delay: true
+fractional_delay_method: linear
+normalization: peak
+attenuation: inverse_distance_4pi
+max_samples_per_notebook_run: 400000
+room_dimension_ranges:
+  x: [6.0, 10.0]
+  y: [5.0, 8.0]
+  z: [4.0, 6.0]
+reflection_coefficient_range: [0.0, 1.0]
+split_ratio:
+  train: 0.7
+  validation: 0.2
+  test: 0.1
+positions:
+  min_wall_distance: 0.5
+  min_source_receiver_distance: 0.5
+  max_attempts: 5000
+semiblind:
+  relative_vector: [1.0, 0.75, 0.0]
+storage:
+  format: hdf5
+  compression: gzip
+  compression_opts: 4
+  chunk_size: 512
+  overwrite: true
+generation:
+  num_samples: 400000
+  num_rooms: 50000
+  rirs_per_room: 16
+  augmented_num_samples: 400000
+  reflection_num_samples: 400000
+  frequency_num_samples: 400000
+  semiblind_num_samples: 400000
+  linking_num_samples: 400000
+augmentation:
+  gaussian_noise: true
+  random_pulses: true
+  obstacle_blocking: true
+  ard_like: true
+  snr_db_range: [30.0, 50.0]
+  pulse_window_seconds: 0.1
+  pulses_min: 10
+  pulses_max: 100
+  obstacle_attenuation: 0.1
+frequency_bands:
+  lowpass_0_1000: [0.0, 1000.0]
+  bandpass_1000_2000: [1000.0, 2000.0]
+  highpass_2000_4000: [2000.0, 4000.0]
+chebyshev_filter:
+  order: 10
+  ripple_db: 1.0
+real_data:
+  archive_search_path: data/external/uploads
+  extracted_data_path: data/raw/but_reverbdb
+  processed_data_path: data/processed/real_but_reverbdb
+  target_sample_rate: 8000
+  target_num_samples: 4096
+  exclude_large_rooms:
+    - conference
+    - lecture
+  selected_room_keywords:
+    - hotel
+    - meeting
+    - office
+    - staircase

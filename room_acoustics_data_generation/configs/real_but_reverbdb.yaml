@@ -1,0 +1,29 @@
+dataset_name: real_but_reverbdb
+description: BUT ReverbDB extraction, indexing, metadata parsing, and preprocessing.
+output_subdir: data/processed/real_but_reverbdb
+real_data:
+  archive_search_path: data/external/uploads
+  extracted_data_path: data/raw/but_reverbdb
+  processed_data_path: data/processed/real_but_reverbdb
+  archive_patterns:
+    - BUT_ReverbDB_rel_19_06_RIR-Only.tgz
+    - BUT_ReverbDB*RIR*.tgz
+    - BUT_ReverbDB*RIR*.tar.gz
+  target_sample_rate: 8000
+  target_num_samples: 4096
+  exclude_large_rooms:
+    - conference
+    - lecture
+  selected_room_keywords:
+    - hotel
+    - meeting
+    - office
+    - staircase
+  metadata_parsing:
+    parse_json: true
+    parse_csv: true
+    parse_text: true
+    tolerate_missing_fields: true
+assumptions:
+  - Real data is not generated or faked if the archive is absent.
+  - Large rooms are excluded by keyword and, when metadata exists, by room dimensions outside the moderate/small scope.
