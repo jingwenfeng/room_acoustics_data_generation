@@ -1,7 +1,5 @@
 # Notebook and Code Guide
 
-This file explains the notebooks and the main code files in simple English.
-
 The project makes room sound data. This data is used later to train a machine learning model.
 
 A **room impulse response** is often called an **RIR**. In simple words, an RIR is a short sound signal that shows how sound echoes inside a room. If a room is big, small, empty, or has soft walls, the RIR changes.
